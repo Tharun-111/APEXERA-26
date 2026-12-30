@@ -1,15 +1,14 @@
 import { useState } from "react";
 import { X } from "lucide-react";
 
-const REGISTRATION_DEADLINE = new Date("2026-03-10T23:59:00").getTime();
 
 const events = [
-  { id: "mind", icon: "🤖", title: "MIND", desc: "AI for Sustainable Innovation - Explore Generative AI and learn how to build solutions for a sustainable future.", day: 1, registerUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfSqryRU_JP-HxXo4eUU6_slK2k4miW9PfkqOcbUVN9joYO_Q/viewform?usp=sharing" },
-  { id: "convergence", icon: "💡", title: "Convergence", desc: "SDG Hackathon – Develop impactful solutions aligned with global sustainability goals (SDG 7, 9, 13, 17).", day: 1, registerUrl: "https://docs.google.com/forms/d/e/1FAIpQLSem6zcqE81PLgEfALlzleaqGzdCtSlEhb2ugNNbnAj-2sldbQ/viewform?usp=header" },
-  { id: "algoarena", icon: "💻", title: "AlgoArena", desc: "Coding for a Sustainable Tomorrow - Two-round coding competition with cash prizes for top 3 winners!", day: 1, registerUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfz6LBgLJY1GAN_I6S3DjKMbizdvF8hBT1ubg3vhEHLNpYPQw/viewform?usp=dialog" },
-  { id: "techtangle", icon: "⚡", title: "TechTangle", desc: "Entangling Creativity with Sustainable Technology - Create mini-models in MATLAB that solve real sustainability challenges.", day: 2, registerUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeV6JBjkQ2iXhXnExCmrtAh4rFQ2fsVz0t-lbS35y0VAb0sHg/viewform?usp=header" },
-  { id: "innovision", icon: "🚀", title: "InnoVision", desc: "Innovating for a Greener Future - Pitch your sustainable business ideas and win cash prizes and certificates!", day: 2, registerUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeIIAaJ05nC7et66tkAfRyyCRq2lOkNYxjJNIXJRk8TIDLchA/viewform?usp=header" },
-  { id: "wordwarriors", icon: "🎤", title: "Word Warriors", desc: "Debating the Future of Sustainability - Tackle SDG-related topics and win prizes for your eloquence!", day: 2, registerUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeycVXI_gsxOIkHaOFY2m3R2vi1O5Zkm77QhuRZ9fgIEBOqxw/viewform?usp=publish-editor" },
+  { id: "mind", icon: "🤖", title: "MIND", desc: "AI for Sustainable Innovation - Explore Generative AI and learn how to build solutions for a sustainable future.", day: 1 },
+  { id: "convergence", icon: "💡", title: "Convergence", desc: "SDG Hackathon – Develop impactful solutions aligned with global sustainability goals (SDG 7, 9, 13, 17).", day: 1 },
+  { id: "algoarena", icon: "💻", title: "AlgoArena", desc: "Coding for a Sustainable Tomorrow - Two-round coding competition with cash prizes for top 3 winners!", day: 1 },
+  { id: "techtangle", icon: "⚡", title: "TechTangle", desc: "Entangling Creativity with Sustainable Technology - Create mini-models in MATLAB that solve real sustainability challenges.", day: 2 },
+  { id: "innovision", icon: "🚀", title: "InnoVision", desc: "Innovating for a Greener Future - Pitch your sustainable business ideas and win cash prizes and certificates!", day: 2 },
+  { id: "wordwarriors", icon: "🎤", title: "Word Warriors", desc: "Debating the Future of Sustainability - Tackle SDG-related topics and win prizes for your eloquence!", day: 2 },
 ];
 
 const eventDetails: Record<string, { title: string; subtitle: string; description: string; outcome: string; sdgs: string }> = {
@@ -24,7 +23,6 @@ const eventDetails: Record<string, { title: string; subtitle: string; descriptio
 const EventsSection = () => {
   const [selectedEvent, setSelectedEvent] = useState<string | null>(null);
   const detail = selectedEvent ? eventDetails[selectedEvent] : null;
-  const isExpired = Date.now() >= REGISTRATION_DEADLINE;
 
   const day1 = events.filter(e => e.day === 1);
   const day2 = events.filter(e => e.day === 2);
@@ -37,15 +35,9 @@ const EventsSection = () => {
         <button onClick={() => setSelectedEvent(event.id)} className="btn-electric text-sm px-5 py-2.5 flex-1 min-w-[100px]">
           <span className="relative z-10">Know More</span>
         </button>
-        {isExpired ? (
           <button disabled className="btn-electric-outline text-sm px-5 py-2.5 flex-1 min-w-[100px] text-center opacity-50 cursor-not-allowed">
             Registration Closed
           </button>
-        ) : (
-          <a href={event.registerUrl} target="_blank" rel="noopener noreferrer" className="btn-electric-outline text-sm px-5 py-2.5 flex-1 min-w-[100px] text-center">
-            Register
-          </a>
-        )}
       </div>
     </div>
   );

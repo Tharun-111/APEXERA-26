@@ -11,16 +11,16 @@ const whyItems = [
 const ContactSection = () => {
   return (
     <section id="contact" className="min-h-screen flex flex-col justify-center items-center px-4 sm:px-6 py-20 sm:py-24">
-      <h2 className="section-glow-title text-3xl sm:text-4xl md:text-5xl mb-8 sm:mb-12">Join Us at APEXERA '26</h2>
+      <h2 className="section-glow-title text-3xl sm:text-4xl md:text-5xl mb-8 sm:mb-12">APEXERA '26 — Event Archive</h2>
 
       <div className="max-w-5xl w-full">
         {/* Why attend */}
         <div className="glass-card p-6 sm:p-10 mb-10">
           <h3 className="text-primary font-bold text-xl sm:text-2xl mb-2 relative z-10" style={{ fontFamily: "'Rajdhani', sans-serif" }}>
-            🎉 Registration is 100% FREE!
+            March 2026 event — registrations closed
           </h3>
           <h3 className="text-primary font-bold text-lg sm:text-xl mt-4 mb-6 relative z-10" style={{ fontFamily: "'Rajdhani', sans-serif" }}>
-            Why You Should Attend?
+            Original event highlights
           </h3>
           <ul className="space-y-4 relative z-10">
             {whyItems.map((item, i) => (
@@ -35,11 +35,10 @@ const ContactSection = () => {
         {/* Footer */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           <div>
-            <h3 className="text-primary font-bold text-lg sm:text-xl mb-4" style={{ fontFamily: "'Rajdhani', sans-serif" }}>📞 Contact Us</h3>
+            <h3 className="text-primary font-bold text-lg sm:text-xl mb-4" style={{ fontFamily: "'Rajdhani', sans-serif" }}>Event venue</h3>
             <p className="text-muted-foreground text-sm sm:text-base mb-1">Sri Sairam Engineering College</p>
             <p className="text-muted-foreground text-sm sm:text-base mb-1">Chennai, Tamil Nadu</p>
-           <p className="text-muted-foreground text-sm sm:text-base mb-1">Email: <a href="mailto:sec23ee010@sairamtap.edu.in" >sec23ee010@sairamtap.edu.in</a></p>
-            <p className="text-muted-foreground text-sm sm:text-base">Phone: +91 9150167085</p>
+
           </div>
           <div>
             <h3 className="text-primary font-bold text-lg sm:text-xl mb-4" style={{ fontFamily: "'Rajdhani', sans-serif" }}>🔗 Quick Links</h3>
@@ -54,7 +53,7 @@ const ContactSection = () => {
           <div>
             <h3 className="text-primary font-bold text-lg sm:text-xl mb-4" style={{ fontFamily: "'Rajdhani', sans-serif" }}>🌱 About APEXERA '26</h3>
             <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-              Sustainable Development Congress - Towards the Summit of Sustainable Era. Join us in creating innovative solutions for a greener, more sustainable tomorrow.
+              Sustainable Development Congress - Towards the Summit of Sustainable Era. Historical portfolio showcase; no live registration or inquiry collection.
             </p>
           </div>
         </div>

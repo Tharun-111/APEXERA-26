@@ -83,7 +83,7 @@ const HeroSection = () => {
         {[
           { icon: "📅", title: "Date & Time", value: "16th & 17th March 2026" },
           { icon: "📍", title: "Venue", value: "Sri Sairam Engineering College" },
-          { icon: "🎟️", title: "Registration", value: "FREE FOR ALL", highlight: true },
+          { icon: "🎟️", title: "Registration", value: "CLOSED — EVENT ARCHIVE", highlight: true },
         ].map((item) => (
           <div key={item.title} className="glass-card p-4 sm:p-6 text-center min-w-[160px]">
             <h3 className="text-primary font-display font-bold text-base sm:text-lg mb-2">{item.icon} {item.title}</h3>

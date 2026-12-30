@@ -71,3 +71,8 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+
+## Portfolio archive
+
+This deployment branch is an archival demonstration of the March 2026 congress site. All registrations are closed permanently in this demo, and contact links are disabled. The GitHub Pages workflow builds and tests this branch before publishing.

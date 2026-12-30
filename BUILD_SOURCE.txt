@@ -1,0 +1,1 @@
+Static portfolio demonstration, built from source branch portfolio-demo at cfb04f78b71f2eeb7923c611f18ba2c91f8a4930. Source and history remain in the original repository. No real private data or external operations. Locally built and tested; hosting verification separate.
